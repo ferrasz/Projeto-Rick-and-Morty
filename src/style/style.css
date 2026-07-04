@@ -1,0 +1,12 @@
+@import url(./global.css);
+
+header{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 7px 35px;
+    gap: 15px;
+    background-color: var(--color-blue);
+    font-family: var(--font-family-primary);
+    font-weight: var(--font-weight-body);
+}

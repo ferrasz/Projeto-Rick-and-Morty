@@ -10,7 +10,7 @@
     /* -------- CORES ------ */
     --color-blue: #11B0C8;
     --color-black: #000000;
-    --color-white: #FFFFFF;
+    --color-lightblack: #1A1A1A;
 
     /* FONTES */
 
@@ -23,7 +23,7 @@
     --font-weight-h1: 700;
     --font-weight-h2: 700;
     --font-weight-h3: 700;
-    --font-weight-body: 400;
+    --font-weight-body: 700;
     --font-weight-button: 700;
 
     --font-family-primary: "Poppins", sans-serif;
