@@ -5,13 +5,15 @@ header{
     justify-content: end;
     align-items: center;
     padding: 7px 35px;
-    gap: 15px;
     background-color: var(--color-blue);
     font-family: var(--font-family-primary);
     font-weight: var(--font-weight-body);
 }
 
 header a{
+    display: flex;
+    align-items: center;
+    gap: 15px;
     text-decoration: none;
     color: var(--color-black);
 }
@@ -65,4 +67,52 @@ nav{
     background-color: transparent;
     border: 1px solid var(--color-blue);
     color: var(--color-blue);
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 60px;
+    background-color: var(--color-lightblack);
+}
+
+section h2{
+    text-align: center;
+    font-family: var(--font-family-primary);
+    font-size: var(--font-size-h2);
+    color: white;
+    font-weight: var(--font-weight-h2);
+}
+
+section h2 span{
+    color: var(--color-blue);
+}
+
+.container-personagens{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px 20px;
+    border-radius: 20px;
+    background-color: var(--color-black);
+    width: 293px;
+    color: white;
+}
+
+.details-personagens{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-family-primary);
+}
+
+.card h3{
+    text-align: center;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
